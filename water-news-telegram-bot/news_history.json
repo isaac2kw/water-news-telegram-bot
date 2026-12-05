@@ -20,208 +20,6 @@
     "date_context": "Aug. 11, 2026",
     "specs": [],
     "source": "Bing News Global MBR",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ac192330f8f4cafaea4a28e7e5dfac6&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2faustralias-largest-inland-wastewater-treatment-facility-selects-memcor-mbr-system-for-expansion-302846252.html&c=12856373631053607080&mkt=en-us",
-    "score": 37,
-    "keywords": [
-      "mbr",
-      "wastewater",
-      "water treatment",
-      "expansion",
-      "dupont"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-09-29",
-    "title": "새만금개발공사, 1054억 규모 수변도시 하수처리장 입찰공고 - 뉴시스",
-    "ko_title": "새만금개발공사, 1054억 규모 수변도시 하수처리장 입찰공고 - 뉴시스",
-    "brief": "새만금개발공사, 1054억 규모 수변도시 하수처리장 입찰공고 뉴시스",
-    "summary": "새만금개발공사, 1054억 규모 수변도시 하수처리장 입찰공고 뉴시스",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "수처리 산업동향",
-    "countries": [
-      "대한민국"
-    ],
-    "companies": [],
-    "technologies": [
-      "하수처리",
-      "수처리",
-      "하수처리장"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-09-29",
-    "specs": [],
-    "source": "Google News Korea 상하수도",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ySjQtSDFTLTNTU1BjTGVTc2xncW42SEd1VXBINmJzUW9NeHg5Z3JpTU1tckJnYUQxU1B0Nk5Ya3RsTU9neHNGRFdGRktleHJ1aHZTVWQ0b1RGekZpVS0zU9IBeEFVX3lxTE5DajNtcVZjLVF5ejhoS2R4eE5jUFhvMy1Ndllwc3RycGpDUkwySzlXZDhHeUpZWU1pNmt6QzdBUDlSTERCWVd2OFAxRjk2MWFLNnJMbVhlMzJ2VHc4SVRLUGl0NWJfaE1tYl93a3RsOGc3VWNhT2hjUA?oc=5",
-    "score": 26,
-    "keywords": [
-      "하수처리",
-      "수처리",
-      "하수처리장"
-    ],
-    "domestic": true,
-    "region": "domestic",
-    "source_type": "search_rss",
-    "image": ""
-  },
-  {
-    "date": "2026-09-28",
-    "title": "NX Filtration N : demonstrates proven membrane technology for advanced water reuse in New Delhi",
-    "ko_title": "NX Filtration N : demonstrates proven membrane technology for advanced water reuse in New Delhi",
-    "brief": "The Netherlands, 28 September 2026 - During India International Water Week (IIWW) 2026, NX Filtration presented its proven Hollow Fiber Nanofiltration (HFNF) technology at the Okhl",
-    "summary": "The Netherlands, 28 September 2026 - During India International Water Week (IIWW) 2026, NX Filtration presented its proven Hollow Fiber Nanofiltration (HFNF) technology at the Okhla wastewater ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "분리막/MBR",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "membrane",
-      "hollow fiber",
-      "wastewater",
-      "water reuse"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-09-28",
-    "specs": [],
-    "source": "Bing News Global Membrane Reuse",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ac215206512454f93c5bc44b3c37184&url=https%3a%2f%2fwww.marketscreener.com%2fnews%2fnx-filtration-n-demonstrates-proven-membrane-technology-for-advanced-water-reuse-in-new-delhi-ce785adcdf89f225&c=7324323096318801119&mkt=en-us",
-    "score": 33,
-    "keywords": [
-      "membrane",
-      "hollow fiber",
-      "wastewater",
-      "water reuse"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-08-11",
-    "title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
-    "ko_title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
-    "brief": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026",
-    "summary": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026 /PRNewswire/ -- ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "분리막/MBR",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "mbr",
-      "wastewater",
-      "water treatment",
-      "expansion",
-      "dupont"
-    ],
-    "policy_alert": "",
-    "date_context": "Aug. 11, 2026",
-    "specs": [],
-    "source": "Bing News Global MBR",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ac21520a4d34e6399a5445a3eb3d15b&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2faustralias-largest-inland-wastewater-treatment-facility-selects-memcor-mbr-system-for-expansion-302846252.html&c=12856373631053607080&mkt=en-us",
-    "score": 37,
-    "keywords": [
-      "mbr",
-      "wastewater",
-      "water treatment",
-      "expansion",
-      "dupont"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-09-30",
-    "title": "공촌하수처리장 증설 앞두고…하루 4만t 더 방류, 공촌천 수질 우려 급증 - v.daum.net",
-    "ko_title": "공촌하수처리장 증설 앞두고…하루 4만t 더 방류, 공촌천 수질 우려 급증 - v.daum.net",
-    "brief": "공촌하수처리장 증설 앞두고…하루 4만t 더 방류, 공촌천 수질 우려 급증 v.daum.net",
-    "summary": "공촌하수처리장 증설 앞두고…하루 4만t 더 방류, 공촌천 수질 우려 급증 v.daum.net",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "수처리 산업동향",
-    "countries": [
-      "대한민국"
-    ],
-    "companies": [],
-    "technologies": [
-      "하수처리",
-      "수처리",
-      "하수처리장"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-09-30",
-    "specs": [],
-    "source": "Google News Korea 상하수도",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZaFU4YjBVVmZDNG11MmwzY05PbWtRRERGVjRvSXJEal9WbW5rb1FKV01LWjdwWWFPOGZpX25BM0lncUFsLUE?oc=5",
-    "score": 26,
-    "keywords": [
-      "하수처리",
-      "수처리",
-      "하수처리장"
-    ],
-    "domestic": true,
-    "region": "domestic",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-09-28",
-    "title": "NX Filtration N : demonstrates proven membrane technology for advanced water reuse in New Delhi",
-    "ko_title": "NX Filtration N : demonstrates proven membrane technology for advanced water reuse in New Delhi",
-    "brief": "The Netherlands, 28 September 2026 - During India International Water Week (IIWW) 2026, NX Filtration presented its proven Hollow Fiber Nanofiltration (HFNF) technology at the Okhl",
-    "summary": "The Netherlands, 28 September 2026 - During India International Water Week (IIWW) 2026, NX Filtration presented its proven Hollow Fiber Nanofiltration (HFNF) technology at the Okhla wastewater ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "분리막/MBR",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "membrane",
-      "hollow fiber",
-      "wastewater",
-      "water reuse"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-09-28",
-    "specs": [],
-    "source": "Bing News Global Membrane Reuse",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ac2664295da46cb97f487b65121a6d7&url=https%3a%2f%2fwww.marketscreener.com%2fnews%2fnx-filtration-n-demonstrates-proven-membrane-technology-for-advanced-water-reuse-in-new-delhi-ce785adcdf89f225&c=7324323096318801119&mkt=en-us",
-    "score": 33,
-    "keywords": [
-      "membrane",
-      "hollow fiber",
-      "wastewater",
-      "water reuse"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-08-11",
-    "title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
-    "ko_title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
-    "brief": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026",
-    "summary": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026 /PRNewswire/ -- ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "분리막/MBR",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "mbr",
-      "wastewater",
-      "water treatment",
-      "expansion",
-      "dupont"
-    ],
-    "policy_alert": "",
-    "date_context": "Aug. 11, 2026",
-    "specs": [],
-    "source": "Bing News Global MBR",
     "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ac26641f5c040aaae5ac38e1e05d645&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2faustralias-largest-inland-wastewater-treatment-facility-selects-memcor-mbr-system-for-expansion-302846252.html&c=12856373631053607080&mkt=en-us",
     "score": 37,
     "keywords": [
@@ -51066,6 +50864,212 @@
     "specs": [],
     "source": "Google News Korea 상하수도",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fd0JKa1d6TEQtZ0xzLXp5V0hnZzAyTW5FSnBBbkpDalhjZV9iRndobmNkZ0ZCQkdYTGRHLVliUkZMZVJ3RTA5SXMzLTRkXzJtSnN2bWpMUHI0MEZ3aGRLSHdPS2N0RGVzVEQzVEtR?oc=5",
+    "score": 18,
+    "keywords": [
+      "폐수처리",
+      "수처리"
+    ],
+    "domestic": true,
+    "region": "domestic",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-10-22",
+    "title": "QUA Expands Membrane Portfolio with EnviQ® RF 30, a Compact, Ready-to-Install MBR Technology for Decentralized Wastewater Treatment",
+    "ko_title": "QUA Expands Membrane Portfolio with EnviQ® RF 30, a Compact, Ready-to-Install MBR Technology for Decentralized Wastewater Treatment",
+    "brief": "EnviQ® RF 30 is a compact membrane module for membrane bioreactor and submerged ultrafiltration applications, enabling decentralized water and wastewater treatment, flexible deploy",
+    "summary": "EnviQ® RF 30 is a compact membrane module for membrane bioreactor and submerged ultrafiltration applications, enabling decentralized water and wastewater treatment, flexible deployment where space and ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "분리막/MBR",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "mbr",
+      "membrane bioreactor",
+      "membrane",
+      "ultrafiltration",
+      "wastewater",
+      "water treatment",
+      "membrane module"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-10-22",
+    "specs": [],
+    "source": "Bing News Global MBR",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148410c6b7444fbf4fb2b81b41021a&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2fqua-expands-membrane-portfolio-with-enviq-rf-30-a-compact-ready-to-install-mbr-technology-for-decentralized-wastewater-treatment-302917319.html&c=6561925453484023863&mkt=en-us",
+    "score": 59,
+    "keywords": [
+      "mbr",
+      "membrane bioreactor",
+      "membrane",
+      "ultrafiltration",
+      "wastewater",
+      "water treatment",
+      "membrane module"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-11-27",
+    "title": "QUA streamlines decentralized wastewater treatment with new membrane system",
+    "ko_title": "QUA streamlines decentralized wastewater treatment with new membrane system",
+    "brief": "QUA, a global manufacturer of advanced membrane technologies for water and wastewater treatment, has launched EnviQ RF 30, a compact membrane unit for membrane bioreactor (MBR) and",
+    "summary": "QUA, a global manufacturer of advanced membrane technologies for water and wastewater treatment, has launched EnviQ RF 30, a compact membrane unit for membrane bioreactor (MBR) and submerged ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "분리막/MBR",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "mbr",
+      "membrane bioreactor",
+      "membrane",
+      "wastewater",
+      "water treatment"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-11-27",
+    "specs": [],
+    "source": "Bing News Global UF MF",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14841f636744c49f0c08249d4d2b7d&url=https%3a%2f%2finsights.globalspec.com%2farticle%2f25239%2fqua-streamlines-decentralized-wastewater-treatment-with-new-membrane-system&c=12904225969056844713&mkt=en-us",
+    "score": 43,
+    "keywords": [
+      "mbr",
+      "membrane bioreactor",
+      "membrane",
+      "wastewater",
+      "water treatment"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "search_rss",
+    "image": ""
+  },
+  {
+    "date": "2026-10-29",
+    "title": "Water and Wastewater Treatment Technologies Market - Global Forecast to 2036 | Market to Reach US$191.12 Billion as PFAS Rules, Membrane Filtration, and Digital Water Drive 5.8 ...",
+    "ko_title": "Water and Wastewater Treatment Technologies Market - Global Forecast to 2036 | Market to Reach US$191.12 Billion as PFAS Rules, Membrane Filtration, and Digital Water Drive 5.8 ...",
+    "brief": "Dublin, Oct. 29, 2026 (GLOBE NEWSWIRE)-- \"Water and Wastewater Treatment Technologies Market, - Global Forecast to 2036\" has been added to ResearchAndMarkets.com's offering. The gl",
+    "summary": "Dublin, Oct. 29, 2026 (GLOBE NEWSWIRE)-- \"Water and Wastewater Treatment Technologies Market, - Global Forecast to 2036\" has been added to ResearchAndMarkets.com's offering. The global water and ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "PFAS/오염물",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "membrane",
+      "wastewater",
+      "water treatment",
+      "pfas"
+    ],
+    "policy_alert": "",
+    "date_context": "Oct. 29, 2026",
+    "specs": [
+      "191.12 Billion"
+    ],
+    "source": "Bing News Global MBR",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148410c6b7444fbf4fb2b81b41021a&url=https%3a%2f%2ffinance.yahoo.com%2ftechnology%2farticles%2fwater-wastewater-treatment-technologies-market-161100681.html&c=13833927766061043742&mkt=en-us",
+    "score": 33,
+    "keywords": [
+      "membrane",
+      "wastewater",
+      "water treatment",
+      "pfas"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-11-27",
+    "title": "Solar-powered system targets fouling in complex wastewater treatment",
+    "ko_title": "Solar-powered system targets fouling in complex wastewater treatment",
+    "brief": "Researchers at the Xinjiang Technical Institute of Physics and Chemistry (XTIPC) of the Chinese Academy of Sciences (CAS) have developed a solar-powered electrocoagulation–membrane",
+    "summary": "Researchers at the Xinjiang Technical Institute of Physics and Chemistry (XTIPC) of the Chinese Academy of Sciences (CAS) have developed a solar-powered electrocoagulation–membrane filtration (SPEC-MF ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "분리막/MBR",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "membrane",
+      "wastewater",
+      "water treatment"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-11-27",
+    "specs": [],
+    "source": "Bing News Global Membrane Reuse",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14841124844df89a6ac12678948ed1&url=https%3a%2f%2ftechxplore.com%2fnews%2f2026-11-solar-powered-fouling-complex-wastewater.html&c=415962061404079962&mkt=en-us",
+    "score": 23,
+    "keywords": [
+      "membrane",
+      "wastewater",
+      "water treatment"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-08-11",
+    "title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
+    "ko_title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
+    "brief": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026",
+    "summary": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026 /PRNewswire/ -- ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "분리막/MBR",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "mbr",
+      "wastewater",
+      "water treatment",
+      "expansion",
+      "dupont"
+    ],
+    "policy_alert": "",
+    "date_context": "Aug. 11, 2026",
+    "specs": [],
+    "source": "Bing News Global MBR",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148410c6b7444fbf4fb2b81b41021a&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2faustralias-largest-inland-wastewater-treatment-facility-selects-memcor-mbr-system-for-expansion-302846252.html&c=12856373631053607080&mkt=en-us",
+    "score": 37,
+    "keywords": [
+      "mbr",
+      "wastewater",
+      "water treatment",
+      "expansion",
+      "dupont"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-12-05",
+    "title": "양산시 공공폐수처리시설 실태평가 최우수 - 얼리어답터뉴스",
+    "ko_title": "양산시 공공폐수처리시설 실태평가 최우수 - 얼리어답터뉴스",
+    "brief": "양산시 공공폐수처리시설 실태평가 최우수 얼리어답터뉴스",
+    "summary": "양산시 공공폐수처리시설 실태평가 최우수 얼리어답터뉴스",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "수처리 산업동향",
+    "countries": [
+      "대한민국"
+    ],
+    "companies": [],
+    "technologies": [
+      "폐수처리",
+      "수처리"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-12-05",
+    "specs": [],
+    "source": "Google News Korea 상하수도",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jNWZiYTBMbzFzc0ZIaWxmYlB6MC1QXzdrdnpfVFJCV1BZaHZKWTFVTndLZS1UMXlnVV8xTUVQWlhOWS1vV3Vwdjhn?oc=5",
     "score": 18,
     "keywords": [
       "폐수처리",
