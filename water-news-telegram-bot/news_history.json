@@ -1,407 +1,5 @@
 [
   {
-    "date": "2025-02-27",
-    "title": "02271pfas-problem",
-    "ko_title": "02271pfas-problem",
-    "brief": "The Current Status Of Regulations Targeting The PFAS Problem",
-    "summary": "The Current Status Of Regulations Targeting The PFAS Problem",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "PFAS/오염물",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "pfas"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2025-02-27",
-    "specs": [],
-    "source": "WaterNewsWire",
-    "link": "https://waternewswire.com/news/2025/02271pfas-problem",
-    "score": 10,
-    "keywords": [
-      "pfas"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2025-02-28",
-    "title": "Construction Begins on Nation's First Direct-to-Distribution Water Reuse Facility",
-    "ko_title": "Construction Begins on Nation's First Direct-to-Distribution Water Reuse Facility",
-    "brief": "Construction has begun on a 10-million-gallon-per day advanced purification facility in El Paso, Texas—the first direct potable reuse project of its kind in the U.S. The purified w",
-    "summary": "Construction has begun on a 10-million-gallon-per day advanced purification facility in El Paso, Texas—the first direct potable reuse project of its kind in the U.S. The purified water will supplement ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "재이용수",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "water reuse"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2025-02-28",
-    "specs": [],
-    "source": "Bing News Global Membrane Reuse",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6acc2851cb6f4086bf27d87f00e5bb7a&url=https%3a%2f%2fwww.enr.com%2farticles%2f60380-construction-begins-on-nations-first-direct-to-distribution-water-reuse-facility&c=623439175161113546&mkt=en-us",
-    "score": 9,
-    "keywords": [
-      "water reuse"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-10-07",
-    "title": "Saudi Arabia Water and Wastewater Treatment Market Size and Forecast, 2026-2034 | Market to Reach US$7.96 Billion as Recycling, Urban Growth, and Industrial Demand Drive 7.05% CAGR",
-    "ko_title": "Saudi Arabia Water and Wastewater Treatment Market Size and Forecast, 2026-2034 | Market to Reach US$7.96 Billion as Recycling, Urban Growth, and Industrial Demand Drive 7.05% CAGR",
-    "brief": "ROI opportunities center on water reuse, automation and lifecycle services that reduce freshwater use, operating risk and maintenance costs across municipal and industrial projects",
-    "summary": "ROI opportunities center on water reuse, automation and lifecycle services that reduce freshwater use, operating risk and maintenance costs across municipal and industrial projectsDublin, Oct. 07, ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "재이용수",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "wastewater",
-      "water reuse",
-      "water treatment",
-      "cip"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-10-07",
-    "specs": [
-      "7.96 Billion",
-      "7.05%"
-    ],
-    "source": "Bing News Global Membrane Reuse",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6accaf6755094790a431f894c68bee4e&url=https%3a%2f%2ffinance.yahoo.com%2fenergy%2farticles%2fsaudi-arabia-water-wastewater-treatment-151100391.html&c=11808994508983854529&mkt=en-us",
-    "score": 31,
-    "keywords": [
-      "wastewater",
-      "water reuse",
-      "water treatment",
-      "cip"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-08-11",
-    "title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
-    "ko_title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
-    "brief": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026",
-    "summary": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026 /PRNewswire/ -- ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "분리막/MBR",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "mbr",
-      "wastewater",
-      "water treatment",
-      "expansion",
-      "dupont"
-    ],
-    "policy_alert": "",
-    "date_context": "Aug. 11, 2026",
-    "specs": [],
-    "source": "Bing News Global MBR",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6accaf663fca4eb4b10b8bcf50a6e406&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2faustralias-largest-inland-wastewater-treatment-facility-selects-memcor-mbr-system-for-expansion-302846252.html&c=12856373631053607080&mkt=en-us",
-    "score": 37,
-    "keywords": [
-      "mbr",
-      "wastewater",
-      "water treatment",
-      "expansion",
-      "dupont"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-10-12",
-    "title": "집중호우 때마다 ‘과부하’…백령도 가을하수처리장 불명수 골머리 - 중부일보",
-    "ko_title": "집중호우 때마다 ‘과부하’…백령도 가을하수처리장 불명수 골머리 - 중부일보",
-    "brief": "집중호우 때마다 ‘과부하’…백령도 가을하수처리장 불명수 골머리 중부일보",
-    "summary": "집중호우 때마다 ‘과부하’…백령도 가을하수처리장 불명수 골머리 중부일보",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "수처리 산업동향",
-    "countries": [
-      "대한민국"
-    ],
-    "companies": [],
-    "technologies": [
-      "하수처리",
-      "수처리",
-      "하수처리장"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-10-12",
-    "specs": [],
-    "source": "Google News Korea 상하수도",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EWndSUDRUZ2ZmRGJLQndVR05wbS1uUGI4dThZWkhySmlJNDB2cTg1SEQ5SzBhbWlSaU5tV3M0cXRpUWlQdUFpUjhsR25jSDdCT0xKTlVwVHAteXM0REpfQzVHdEtGRlowQktYeDlB?oc=5",
-    "score": 26,
-    "keywords": [
-      "하수처리",
-      "수처리",
-      "하수처리장"
-    ],
-    "domestic": true,
-    "region": "domestic",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-10-12",
-    "title": "이한국 청주시의원 \"하수처리장 물 성분 정밀 분석해야\" - 뉴스1",
-    "ko_title": "이한국 청주시의원 \"하수처리장 물 성분 정밀 분석해야\" - 뉴스1",
-    "brief": "이한국 청주시의원 \"하수처리장 물 성분 정밀 분석해야\" 뉴스1",
-    "summary": "이한국 청주시의원 \"하수처리장 물 성분 정밀 분석해야\" 뉴스1",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "수처리 산업동향",
-    "countries": [
-      "대한민국"
-    ],
-    "companies": [],
-    "technologies": [
-      "하수처리",
-      "수처리",
-      "하수처리장"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-10-12",
-    "specs": [],
-    "source": "Google News Korea 상하수도",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyMTJCVmZSdlpWV2NaeUpJX19VVU92TGdxRFh6N0kwTmIwQTFsVUFtTE1raHhVN21QaWUtQk9WOTNVcG85MmNFeTJmbWFMZ2VGMXNtUzN4Um0tY1NQLU9V?oc=5",
-    "score": 26,
-    "keywords": [
-      "하수처리",
-      "수처리",
-      "하수처리장"
-    ],
-    "domestic": true,
-    "region": "domestic",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-10-07",
-    "title": "Saudi Arabia Water and Wastewater Treatment Market Size and Forecast, 2026-2034 | Market to Reach US$7.96 Billion as Recycling, Urban Growth, and Industrial Demand Drive 7.05% CAGR",
-    "ko_title": "Saudi Arabia Water and Wastewater Treatment Market Size and Forecast, 2026-2034 | Market to Reach US$7.96 Billion as Recycling, Urban Growth, and Industrial Demand Drive 7.05% CAGR",
-    "brief": "ROI opportunities center on water reuse, automation and lifecycle services that reduce freshwater use, operating risk and maintenance costs across municipal and industrial projects",
-    "summary": "ROI opportunities center on water reuse, automation and lifecycle services that reduce freshwater use, operating risk and maintenance costs across municipal and industrial projectsDublin, Oct. 07, ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "재이용수",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "wastewater",
-      "water reuse",
-      "water treatment",
-      "cip"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-10-07",
-    "specs": [
-      "7.96 Billion",
-      "7.05%"
-    ],
-    "source": "Bing News Global Membrane Reuse",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6acd2c49dcac434e84f021d6ab961a4b&url=https%3a%2f%2ffinance.yahoo.com%2fenergy%2farticles%2fsaudi-arabia-water-wastewater-treatment-151100391.html&c=11808994508983854529&mkt=en-us",
-    "score": 31,
-    "keywords": [
-      "wastewater",
-      "water reuse",
-      "water treatment",
-      "cip"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-08-11",
-    "title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
-    "ko_title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
-    "brief": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026",
-    "summary": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026 /PRNewswire/ -- ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "분리막/MBR",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "mbr",
-      "wastewater",
-      "water treatment",
-      "expansion",
-      "dupont"
-    ],
-    "policy_alert": "",
-    "date_context": "Aug. 11, 2026",
-    "specs": [],
-    "source": "Bing News Global MBR",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6acd2c482ea241dfa14cdeb67ad64881&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2faustralias-largest-inland-wastewater-treatment-facility-selects-memcor-mbr-system-for-expansion-302846252.html&c=12856373631053607080&mkt=en-us",
-    "score": 37,
-    "keywords": [
-      "mbr",
-      "wastewater",
-      "water treatment",
-      "expansion",
-      "dupont"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-10-07",
-    "title": "Saudi Arabia Water and Wastewater Treatment Market Size and Forecast, 2026-2034 | Market to Reach US$7.96 Billion as Recycling, Urban Growth, and Industrial Demand Drive 7.05% CAGR",
-    "ko_title": "Saudi Arabia Water and Wastewater Treatment Market Size and Forecast, 2026-2034 | Market to Reach US$7.96 Billion as Recycling, Urban Growth, and Industrial Demand Drive 7.05% CAGR",
-    "brief": "ROI opportunities center on water reuse, automation and lifecycle services that reduce freshwater use, operating risk and maintenance costs across municipal and industrial projects",
-    "summary": "ROI opportunities center on water reuse, automation and lifecycle services that reduce freshwater use, operating risk and maintenance costs across municipal and industrial projectsDublin, Oct. 07, ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "재이용수",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "wastewater",
-      "water reuse",
-      "water treatment",
-      "cip"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-10-07",
-    "specs": [
-      "7.96 Billion",
-      "7.05%"
-    ],
-    "source": "Bing News Global Membrane Reuse",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6acd5700df5940d39db5b23247605a8e&url=https%3a%2f%2ffinance.yahoo.com%2fenergy%2farticles%2fsaudi-arabia-water-wastewater-treatment-151100391.html&c=11808994508983854529&mkt=en-us",
-    "score": 31,
-    "keywords": [
-      "wastewater",
-      "water reuse",
-      "water treatment",
-      "cip"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-08-11",
-    "title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
-    "ko_title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
-    "brief": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026",
-    "summary": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026 /PRNewswire/ -- ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "분리막/MBR",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "mbr",
-      "wastewater",
-      "water treatment",
-      "expansion",
-      "dupont"
-    ],
-    "policy_alert": "",
-    "date_context": "Aug. 11, 2026",
-    "specs": [],
-    "source": "Bing News Global MBR",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6acd5700ec4d4ec7a4ae25006ded9a28&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2faustralias-largest-inland-wastewater-treatment-facility-selects-memcor-mbr-system-for-expansion-302846252.html&c=12856373631053607080&mkt=en-us",
-    "score": 37,
-    "keywords": [
-      "mbr",
-      "wastewater",
-      "water treatment",
-      "expansion",
-      "dupont"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-10-13",
-    "title": "Revolutionizing Wastewater Treatment: Membrane Bioreactor Tech to Ensure Clean Water in Cebu - Daily Tribune",
-    "ko_title": "Revolutionizing Wastewater Treatment: Membrane Bioreactor Tech to Ensure Clean Water in Cebu - Daily Tribune",
-    "brief": "Revolutionizing Wastewater Treatment: Membrane Bioreactor Tech to Ensure Clean Water in Cebu Daily Tribune",
-    "summary": "Revolutionizing Wastewater Treatment: Membrane Bioreactor Tech to Ensure Clean Water in Cebu Daily Tribune",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "분리막/MBR",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "membrane bioreactor",
-      "membrane",
-      "wastewater",
-      "water treatment"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-10-13",
-    "specs": [],
-    "source": "Google News Global Membrane MBR",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGRmekt0Rm45UmtNTkpNMXN2STBwRXBvSUN2Y3hZZGJjTW1XZ3VsR012NE9LTzhWdU9OdG1lQzFjYU00UzZEQW9IUEFUZEpFU3Vvck8zNFBManRUWnBtTnBWdWZ3Z2x1aUVHdVJQVll3NmotTjU4dmdoT0xrUDV2WVlWQ3RnTXFZcG1kYUxJM1hCZw?oc=5",
-    "score": 33,
-    "keywords": [
-      "membrane bioreactor",
-      "membrane",
-      "wastewater",
-      "water treatment"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-10-07",
-    "title": "Saudi Arabia Water and Wastewater Treatment Market Size and Forecast, 2026-2034 | Market to Reach US$7.96 Billion as Recycling, Urban Growth, and Industrial Demand Drive 7.05% CAGR",
-    "ko_title": "Saudi Arabia Water and Wastewater Treatment Market Size and Forecast, 2026-2034 | Market to Reach US$7.96 Billion as Recycling, Urban Growth, and Industrial Demand Drive 7.05% CAGR",
-    "brief": "ROI opportunities center on water reuse, automation and lifecycle services that reduce freshwater use, operating risk and maintenance costs across municipal and industrial projects",
-    "summary": "ROI opportunities center on water reuse, automation and lifecycle services that reduce freshwater use, operating risk and maintenance costs across municipal and industrial projectsDublin, Oct. 07, ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "재이용수",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "wastewater",
-      "water reuse",
-      "water treatment",
-      "cip"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-10-07",
-    "specs": [
-      "7.96 Billion",
-      "7.05%"
-    ],
-    "source": "Bing News Global Membrane Reuse",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6acd978d126a4d9fbe42d8c7367f071e&url=https%3a%2f%2ffinance.yahoo.com%2fenergy%2farticles%2fsaudi-arabia-water-wastewater-treatment-151100391.html&c=11808994508983854529&mkt=en-us",
-    "score": 31,
-    "keywords": [
-      "wastewater",
-      "water reuse",
-      "water treatment",
-      "cip"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
     "date": "2026-08-11",
     "title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
     "ko_title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
@@ -51141,6 +50739,410 @@
     "domestic": false,
     "region": "global",
     "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-10-22",
+    "title": "QUA Expands Membrane Portfolio with EnviQ® RF 30, a Compact, Ready-to-Install MBR Technology for Decentralized Wastewater Treatment",
+    "ko_title": "QUA Expands Membrane Portfolio with EnviQ® RF 30, a Compact, Ready-to-Install MBR Technology for Decentralized Wastewater Treatment",
+    "brief": "EnviQ® RF 30 is a compact membrane module for membrane bioreactor and submerged ultrafiltration applications, enabling decentralized water and wastewater treatment, flexible deploy",
+    "summary": "EnviQ® RF 30 is a compact membrane module for membrane bioreactor and submerged ultrafiltration applications, enabling decentralized water and wastewater treatment, flexible deployment where space and ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "분리막/MBR",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "mbr",
+      "membrane bioreactor",
+      "membrane",
+      "ultrafiltration",
+      "wastewater",
+      "water treatment",
+      "membrane module"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-10-22",
+    "specs": [],
+    "source": "Bing News Global MBR",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ec1c260b46599c3efa060243e53c&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2fqua-expands-membrane-portfolio-with-enviq-rf-30-a-compact-ready-to-install-mbr-technology-for-decentralized-wastewater-treatment-302917319.html&c=6561925453484023863&mkt=en-us",
+    "score": 59,
+    "keywords": [
+      "mbr",
+      "membrane bioreactor",
+      "membrane",
+      "ultrafiltration",
+      "wastewater",
+      "water treatment",
+      "membrane module"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-11-23",
+    "title": "Water-Wastewater Treatment Market Report 2026: Global Forecast To 2030 Xylem, Veolia, Hitachi, And Ecolab Accelerate AI-Led Smart Water And Reuse To $657.12 Billion",
+    "ko_title": "Water-Wastewater Treatment Market Report 2026: Global Forecast To 2030 Xylem, Veolia, Hitachi, And Ecolab Accelerate AI-Led Smart Water And Reuse To $657.12 Billion",
+    "brief": "(MENAFN- GlobeNewsWire - Nasdaq) Boost ROI with AI maintenance, IoT monitoring, efficient membranes, water reuse and digital twins to reduce downtime, energy use and lifecycle cost",
+    "summary": "(MENAFN- GlobeNewsWire - Nasdaq) Boost ROI with AI maintenance, IoT monitoring, efficient membranes, water reuse and digital twins to reduce downtime, energy use and lifecycle costs. Dublin, Nov. 23, ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "분리막/MBR",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "membrane",
+      "wastewater",
+      "water reuse",
+      "water treatment",
+      "veolia",
+      "xylem"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-11-23",
+    "specs": [
+      "657.12 Billion"
+    ],
+    "source": "Bing News Global Membrane Reuse",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ec1c2a0a49eea378e23fa274fe9d&url=https%3a%2f%2fmenafn.com%2f1112009022%2fWater-Wastewater-Treatment-Market-Report-2026-Global-Forecast-To-2030-Xylem-Veolia-Hitachi-And-Ecolab-Accelerate-AI-Led-Smart-Water-And-Reuse-To-65712-Billion&c=15343060576672685187&mkt=en-us",
+    "score": 48,
+    "keywords": [
+      "membrane",
+      "wastewater",
+      "water reuse",
+      "water treatment",
+      "veolia",
+      "xylem"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-11-27",
+    "title": "QUA streamlines decentralized wastewater treatment with new membrane system",
+    "ko_title": "QUA streamlines decentralized wastewater treatment with new membrane system",
+    "brief": "QUA, a global manufacturer of advanced membrane technologies for water and wastewater treatment, has launched EnviQ RF 30, a compact membrane unit for membrane bioreactor (MBR) and",
+    "summary": "QUA, a global manufacturer of advanced membrane technologies for water and wastewater treatment, has launched EnviQ RF 30, a compact membrane unit for membrane bioreactor (MBR) and submerged ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "분리막/MBR",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "mbr",
+      "membrane bioreactor",
+      "membrane",
+      "wastewater",
+      "water treatment"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-11-27",
+    "specs": [],
+    "source": "Bing News Global Membrane Reuse",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ec1c2a0a49eea378e23fa274fe9d&url=https%3a%2f%2finsights.globalspec.com%2farticle%2f25239%2fqua-streamlines-decentralized-wastewater-treatment-with-new-membrane-system&c=12904225969056844713&mkt=en-us",
+    "score": 43,
+    "keywords": [
+      "mbr",
+      "membrane bioreactor",
+      "membrane",
+      "wastewater",
+      "water treatment"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-10-29",
+    "title": "Water and Wastewater Treatment Technologies Market - Global Forecast to 2036 | Market to Reach US$191.12 Billion as PFAS Rules, Membrane Filtration, and Digital Water Drive 5.8 ...",
+    "ko_title": "Water and Wastewater Treatment Technologies Market - Global Forecast to 2036 | Market to Reach US$191.12 Billion as PFAS Rules, Membrane Filtration, and Digital Water Drive 5.8 ...",
+    "brief": "Dublin, Oct. 29, 2026 (GLOBE NEWSWIRE)-- \"Water and Wastewater Treatment Technologies Market, - Global Forecast to 2036\" has been added to ResearchAndMarkets.com's offering. The gl",
+    "summary": "Dublin, Oct. 29, 2026 (GLOBE NEWSWIRE)-- \"Water and Wastewater Treatment Technologies Market, - Global Forecast to 2036\" has been added to ResearchAndMarkets.com's offering. The global water and ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "PFAS/오염물",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "membrane",
+      "wastewater",
+      "water treatment",
+      "pfas"
+    ],
+    "policy_alert": "",
+    "date_context": "Oct. 29, 2026",
+    "specs": [
+      "191.12 Billion"
+    ],
+    "source": "Bing News Global MBR",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ec1c260b46599c3efa060243e53c&url=https%3a%2f%2ffinance.yahoo.com%2ftechnology%2farticles%2fwater-wastewater-treatment-technologies-market-161100681.html&c=13833927766061043742&mkt=en-us",
+    "score": 33,
+    "keywords": [
+      "membrane",
+      "wastewater",
+      "water treatment",
+      "pfas"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "하수처리장 악취 줄이는 바이오필터의 작동 원리 - 비건뉴스",
+    "ko_title": "하수처리장 악취 줄이는 바이오필터의 작동 원리 - 비건뉴스",
+    "brief": "하수처리장 악취 줄이는 바이오필터의 작동 원리 비건뉴스",
+    "summary": "하수처리장 악취 줄이는 바이오필터의 작동 원리 비건뉴스",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "수처리 산업동향",
+    "countries": [
+      "대한민국"
+    ],
+    "companies": [],
+    "technologies": [
+      "하수처리",
+      "수처리",
+      "하수처리장"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-12-10",
+    "specs": [],
+    "source": "Google News Korea 상하수도",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xbW93dk94bUxyTnBuRWZEODhWcDU2bEpReXlhS19Gams4YzZyUGRQZU1rbUJQbWsyWS1PVXVfRV9SNU1sckVGLUVFZ2xQSmNNQWQtc2dNWndGN0ZFUXZwRkVubHNaQQ?oc=5",
+    "score": 26,
+    "keywords": [
+      "하수처리",
+      "수처리",
+      "하수처리장"
+    ],
+    "domestic": true,
+    "region": "domestic",
+    "source_type": "search_rss",
+    "image": ""
+  },
+  {
+    "date": "2026-09-29",
+    "title": "QILEE Launches Advanced Buried Modular AO+MBR Integrated Wastewater Treatment System For Global Water Challenges",
+    "ko_title": "QILEE Launches Advanced Buried Modular AO+MBR Integrated Wastewater Treatment System For Global Water Challenges",
+    "brief": "The newly introduced system utilizes a comprehensive, multi-stage process flow: equalization and regulation, anoxic denitrification, aerobic biochemical treatment, membrane separat",
+    "summary": "The newly introduced system utilizes a comprehensive, multi-stage process flow: equalization and regulation, anoxic denitrification, aerobic biochemical treatment, membrane separation, and clear water ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "분리막/MBR",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "mbr",
+      "membrane",
+      "wastewater",
+      "water treatment"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-09-29",
+    "specs": [],
+    "source": "Bing News Global MBR",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ec1c260b46599c3efa060243e53c&url=https%3a%2f%2fmenafn.com%2f1111730136%2fQILEE-Launches-Advanced-Buried-Modular-AOMBR-Integrated-Wastewater-Treatment-System-For-Global-Water-Challenges&c=7603165334902672784&mkt=en-us",
+    "score": 33,
+    "keywords": [
+      "mbr",
+      "membrane",
+      "wastewater",
+      "water treatment"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Health officials: Avoid Ohio River due to sewage leak at the Little Miami Wastewater Treatment Plant - WCPO 9 News",
+    "ko_title": "Health officials: Avoid Ohio River due to sewage leak at the Little Miami Wastewater Treatment Plant - WCPO 9 News",
+    "brief": "Health officials: Avoid Ohio River due to sewage leak at the Little Miami Wastewater Treatment Plant WCPO 9 News",
+    "summary": "Health officials: Avoid Ohio River due to sewage leak at the Little Miami Wastewater Treatment Plant WCPO 9 News",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "수처리 산업동향",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "wastewater",
+      "sewage",
+      "water treatment"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-12-10",
+    "specs": [],
+    "source": "Google News Global Water",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTU9OR0JMdzVnY1llUldKOERkOFc0OE93dGkwOFpNOEM4X0tGSGRnTFVZRWR3TXdHLUtGbC0xeFNsWllhbGViMjhEck9sVHQxcFlJUDY3OGtyWTlEUE8zMXNicDFtVXlsT1gwTzd6dlRTa0F2ZHROMjlRVmNzU1E3ckxYVXlhOEFCUTFFVm1EeFNFVHdKNEZiT2RQVzNOVE94MVZoaFBwUlRlVlNFVlA0Uk9WS1JlZ0l1UmdZdDZvNlBBOGVfaEVMZy00blNUalQtTXExbHBKTUplRmthdVdERkpOdjN2TmM?oc=5",
+    "score": 23,
+    "keywords": [
+      "wastewater",
+      "sewage",
+      "water treatment"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-08-11",
+    "title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
+    "ko_title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
+    "brief": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026",
+    "summary": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026 /PRNewswire/ -- ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "분리막/MBR",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "mbr",
+      "wastewater",
+      "water treatment",
+      "expansion",
+      "dupont"
+    ],
+    "policy_alert": "",
+    "date_context": "Aug. 11, 2026",
+    "specs": [],
+    "source": "Bing News Global MBR",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ec1c260b46599c3efa060243e53c&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2faustralias-largest-inland-wastewater-treatment-facility-selects-memcor-mbr-system-for-expansion-302846252.html&c=12856373631053607080&mkt=en-us",
+    "score": 37,
+    "keywords": [
+      "mbr",
+      "wastewater",
+      "water treatment",
+      "expansion",
+      "dupont"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Missouri DNR awards over $430,000 to Boone County for wastewater system upgrades - KRCG",
+    "ko_title": "Missouri DNR awards over $430,000 to Boone County for wastewater system upgrades - KRCG",
+    "brief": "Missouri DNR awards over $430,000 to Boone County for wastewater system upgrades KRCG",
+    "summary": "Missouri DNR awards over $430,000 to Boone County for wastewater system upgrades KRCG",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "프로젝트/수주",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "wastewater",
+      "award",
+      "upgrade"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-12-10",
+    "specs": [],
+    "source": "Google News Global Water",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc01Xd2FudFdpT0Mza3hBNWllMXhpTHlJc3BrR2hOZ2pCTTFoSTA2NWpOLVlHVTRISEwwQi14Tnhlc2F3ZDhfdVdzZEp2ZmdsanZILXNyVU1DaE40eEpQT1huNDE1VFNsTXRGRHpzUG53cTdicm45dEEtcVFsdU1nMmNmX19WSUtjNHphTEVRejdPOFY4NkpHQ1V1aDVPNzV1UDItWFJ2ODljZHpU?oc=5",
+    "score": 18,
+    "keywords": [
+      "wastewater",
+      "award",
+      "upgrade"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "경기도, 개인하수처리시설 준공 채수 관련 제도개선 간담회 개최 - 경기도뉴스포털",
+    "ko_title": "경기도, 개인하수처리시설 준공 채수 관련 제도개선 간담회 개최 - 경기도뉴스포털",
+    "brief": "경기도, 개인하수처리시설 준공 채수 관련 제도개선 간담회 개최 경기도뉴스포털",
+    "summary": "경기도, 개인하수처리시설 준공 채수 관련 제도개선 간담회 개최 경기도뉴스포털",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "수처리 산업동향",
+    "countries": [
+      "대한민국"
+    ],
+    "companies": [],
+    "technologies": [
+      "하수처리",
+      "수처리"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-12-10",
+    "specs": [],
+    "source": "Google News Korea 상하수도",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGxPbXVvZHpCRE5yYXN6THlMcXA5a21iMnJBaXZqdUVZNXN4akhyb0lma3dRbkNpcF9fbkk4ekNmMWNmcVVWa1RxUU5GWHpoXzY2ZFJuVWhCTnl6OS05OE8xenp6TkpQUDV1cExwMjkzWDE5MS1oU3ozbmFqckdlRjk2T2M?oc=5",
+    "score": 18,
+    "keywords": [
+      "하수처리",
+      "수처리"
+    ],
+    "domestic": true,
+    "region": "domestic",
+    "source_type": "search_rss",
+    "image": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "구미도시공사, 현장 직원 아이디어로 하수처리 핵심 설비 개선…특허 취득 - 미디어디펜스",
+    "ko_title": "구미도시공사, 현장 직원 아이디어로 하수처리 핵심 설비 개선…특허 취득 - 미디어디펜스",
+    "brief": "구미도시공사, 현장 직원 아이디어로 하수처리 핵심 설비 개선…특허 취득 미디어디펜스",
+    "summary": "구미도시공사, 현장 직원 아이디어로 하수처리 핵심 설비 개선…특허 취득 미디어디펜스",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "수처리 산업동향",
+    "countries": [
+      "대한민국"
+    ],
+    "companies": [],
+    "technologies": [
+      "하수처리",
+      "수처리"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-12-10",
+    "specs": [],
+    "source": "Google News Korea 상하수도",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ha2FJYTBneEd4aGpiLWxWT3d2VlBOdEFqZlZHVVdPbmJnXy02TDlJZ3gxZ2VDR196TUZVYlJMa005b1pqXzNHVlpwcFpoTDFuY01vTENjbEduTFFNR0tkb0lwcnlYWXg2WjVr?oc=5",
+    "score": 18,
+    "keywords": [
+      "하수처리",
+      "수처리"
+    ],
+    "domestic": true,
+    "region": "domestic",
+    "source_type": "search_rss",
+    "image": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "경기도, 개인하수처리시설 준공 수질검사 제도 개선 추진…민간 전문기관 활용 검토 - 이코노뉴스",
+    "ko_title": "경기도, 개인하수처리시설 준공 수질검사 제도 개선 추진…민간 전문기관 활용 검토 - 이코노뉴스",
+    "brief": "경기도, 개인하수처리시설 준공 수질검사 제도 개선 추진…민간 전문기관 활용 검토 이코노뉴스",
+    "summary": "경기도, 개인하수처리시설 준공 수질검사 제도 개선 추진…민간 전문기관 활용 검토 이코노뉴스",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "수처리 산업동향",
+    "countries": [
+      "대한민국"
+    ],
+    "companies": [],
+    "technologies": [
+      "하수처리",
+      "수처리"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-12-10",
+    "specs": [],
+    "source": "Google News Korea 상하수도",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2WHlmWmxDZVNfNGktNzUwUHl6TFZfU05ZVUZrUkc0ZUhUOWVQR2U1Rkp1d1RsSVVIU0piWHRXZWxVc3pVaDFhN0Y0dTZpNE1XalQ4OVFrOFY3R1VidzBZZms2aWZscllpSGtaRG91TQ?oc=5",
+    "score": 18,
+    "keywords": [
+      "하수처리",
+      "수처리"
+    ],
+    "domestic": true,
+    "region": "domestic",
+    "source_type": "search_rss",
     "image": ""
   }
 ]
