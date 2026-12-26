@@ -1,178 +1,5 @@
 [
   {
-    "date": "2026-10-30",
-    "title": "Republic, Missouri, expands wastewater treatment capacity to 5 MGD",
-    "ko_title": "Republic, Missouri, expands wastewater treatment capacity to 5 MGD",
-    "brief": "Republic, Missouri, marked completion of a Water Reclamation Facility expansion that raises treatment capacity to 5 MGD and features Missouri’s largest membrane bioreactor ...",
-    "summary": "Republic, Missouri, marked completion of a Water Reclamation Facility expansion that raises treatment capacity to 5 MGD and features Missouri’s largest membrane bioreactor ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "분리막/MBR",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "membrane bioreactor",
-      "membrane",
-      "wastewater",
-      "water treatment",
-      "expansion"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-10-30",
-    "specs": [
-      "5 MGD"
-    ],
-    "source": "Bing News Global MBR",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aeb043add1748939773d6f429ffa834&url=https%3a%2f%2fwww.wwdmag.com%2futility-management%2fnews%2f55415567%2frepublic-missouri-expands-wastewater-treatment-capacity-to-5-mgd&c=9830702586172708060&mkt=en-us",
-    "score": 38,
-    "keywords": [
-      "membrane bioreactor",
-      "membrane",
-      "wastewater",
-      "water treatment",
-      "expansion"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-10-29",
-    "title": "Water and Wastewater Treatment Technologies Market - Global Forecast to 2036 | Market to Reach US$191.12 Billion as PFAS Rules, Membrane Filtration, and Digital Water Drive 5.8 ...",
-    "ko_title": "Water and Wastewater Treatment Technologies Market - Global Forecast to 2036 | Market to Reach US$191.12 Billion as PFAS Rules, Membrane Filtration, and Digital Water Drive 5.8 ...",
-    "brief": "Dublin, Oct. 29, 2026 (GLOBE NEWSWIRE) -- \"Water and Wastewater Treatment Technologies Market, - Global Forecast to 2036\" has been added to ResearchAndMarkets.com's offering. The g",
-    "summary": "Dublin, Oct. 29, 2026 (GLOBE NEWSWIRE) -- \"Water and Wastewater Treatment Technologies Market, - Global Forecast to 2036\" has been added to ResearchAndMarkets.com's offering. The global water and ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "PFAS/오염물",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "membrane",
-      "wastewater",
-      "water treatment",
-      "pfas"
-    ],
-    "policy_alert": "",
-    "date_context": "Oct. 29, 2026",
-    "specs": [
-      "191.12 Billion"
-    ],
-    "source": "Bing News Global MBR",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aeb043add1748939773d6f429ffa834&url=https%3a%2f%2ffinance.yahoo.com%2ftechnology%2farticles%2fwater-wastewater-treatment-technologies-market-161100681.html&c=13833927766061043742&mkt=en-us",
-    "score": 33,
-    "keywords": [
-      "membrane",
-      "wastewater",
-      "water treatment",
-      "pfas"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-09-29",
-    "title": "QILEE Launches Advanced Buried Modular AO+MBR Integrated Wastewater Treatment System For Global Water Challenges",
-    "ko_title": "QILEE Launches Advanced Buried Modular AO+MBR Integrated Wastewater Treatment System For Global Water Challenges",
-    "brief": "The newly introduced system utilizes a comprehensive, multi-stage process flow: equalization and regulation, anoxic denitrification, aerobic biochemical treatment, membrane separat",
-    "summary": "The newly introduced system utilizes a comprehensive, multi-stage process flow: equalization and regulation, anoxic denitrification, aerobic biochemical treatment, membrane separation, and clear water ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "분리막/MBR",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "mbr",
-      "membrane",
-      "wastewater",
-      "water treatment"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-09-29",
-    "specs": [],
-    "source": "Bing News Global MBR",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aeb043add1748939773d6f429ffa834&url=https%3a%2f%2fmenafn.com%2f1111730136%2fQILEE-Launches-Advanced-Buried-Modular-AOMBR-Integrated-Wastewater-Treatment-System-For-Global-Water-Challenges&c=7603165334902672784&mkt=en-us",
-    "score": 33,
-    "keywords": [
-      "mbr",
-      "membrane",
-      "wastewater",
-      "water treatment"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-08-11",
-    "title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
-    "ko_title": "Australia's Largest Inland Wastewater Treatment Facility Selects MemCor™ MBR System for Expansion",
-    "brief": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026",
-    "summary": "The Lower Molonglo Water Quality Control Center will become the largest MBR plant in Australia with the addition of a new DuPont™ MemCor™ MBR system WILMINGTON, Del., Aug. 11, 2026 /PRNewswire/ -- ...",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "분리막/MBR",
-    "countries": [],
-    "companies": [],
-    "technologies": [
-      "mbr",
-      "wastewater",
-      "water treatment",
-      "expansion",
-      "dupont"
-    ],
-    "policy_alert": "",
-    "date_context": "Aug. 11, 2026",
-    "specs": [],
-    "source": "Bing News Global MBR",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aeb043add1748939773d6f429ffa834&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2faustralias-largest-inland-wastewater-treatment-facility-selects-memcor-mbr-system-for-expansion-302846252.html&c=12856373631053607080&mkt=en-us",
-    "score": 37,
-    "keywords": [
-      "mbr",
-      "wastewater",
-      "water treatment",
-      "expansion",
-      "dupont"
-    ],
-    "domestic": false,
-    "region": "global",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
-    "date": "2026-11-04",
-    "title": "기준 초과 하수처리 방류수로 과징금 맞은 밀양시 - 경남도민일보",
-    "ko_title": "기준 초과 하수처리 방류수로 과징금 맞은 밀양시 - 경남도민일보",
-    "brief": "기준 초과 하수처리 방류수로 과징금 맞은 밀양시 경남도민일보",
-    "summary": "기준 초과 하수처리 방류수로 과징금 맞은 밀양시 경남도민일보",
-    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
-    "category": "수처리 산업동향",
-    "countries": [
-      "대한민국"
-    ],
-    "companies": [],
-    "technologies": [
-      "하수처리",
-      "수처리",
-      "방류수"
-    ],
-    "policy_alert": "",
-    "date_context": "기사 기준일: 2026-11-04",
-    "specs": [],
-    "source": "Google News Korea 상하수도",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNVWhlcEY3UkNtdUlFNVVMamcxUndLbjRJZDlodWx1YjZOaE9WLXRQT3dVM1VkZ0dEV3oxTzhkY0VBUjZ2aXNLRlNLSzA2cGNiTmk0dDRjSFFxMHhYdEVLVXNYNkQxLThDa0E?oc=5",
-    "score": 24,
-    "keywords": [
-      "하수처리",
-      "수처리",
-      "방류수"
-    ],
-    "domestic": true,
-    "region": "domestic",
-    "source_type": "rss",
-    "image": ""
-  },
-  {
     "date": "2026-10-23",
     "title": "Water Treatment Market Research, Desalination Investments, Industrial Water Reuse and Smart Treatment Technologies: Market Forecast, Segment Shares, Pricing Trends and Business ...",
     "ko_title": "Water Treatment Market Research, Desalination Investments, Industrial Water Reuse and Smart Treatment Technologies: Market Forecast, Segment Shares, Pricing Trends and Business ...",
@@ -51883,6 +51710,193 @@
     "domestic": true,
     "region": "domestic",
     "source_type": "search_rss",
+    "image": ""
+  },
+  {
+    "date": "2026-10-22",
+    "title": "QUA Expands Membrane Portfolio with EnviQ® RF 30, a Compact, Ready-to-Install MBR Technology for Decentralized Wastewater Treatment",
+    "ko_title": "QUA Expands Membrane Portfolio with EnviQ® RF 30, a Compact, Ready-to-Install MBR Technology for Decentralized Wastewater Treatment",
+    "brief": "EnviQ® RF 30 is a compact membrane module for membrane bioreactor and submerged ultrafiltration applications, enabling decentralized water and wastewater treatment, flexible deploy",
+    "summary": "EnviQ® RF 30 is a compact membrane module for membrane bioreactor and submerged ultrafiltration applications, enabling decentralized water and wastewater treatment, flexible deployment where space and ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "분리막/MBR",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "mbr",
+      "membrane bioreactor",
+      "membrane",
+      "ultrafiltration",
+      "wastewater",
+      "water treatment",
+      "membrane module"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-10-22",
+    "specs": [],
+    "source": "Bing News Global MBR",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f1195c27947c1ac32ac030a490d66&url=https%3a%2f%2fwww.prnewswire.com%2fnews-releases%2fqua-expands-membrane-portfolio-with-enviq-rf-30-a-compact-ready-to-install-mbr-technology-for-decentralized-wastewater-treatment-302917319.html&c=6561925453484023863&mkt=en-us",
+    "score": 59,
+    "keywords": [
+      "mbr",
+      "membrane bioreactor",
+      "membrane",
+      "ultrafiltration",
+      "wastewater",
+      "water treatment",
+      "membrane module"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Ultrafiltration - Global Strategic Business Report 2026: Capitalize on a $3.9 Billion Market by 2032 as DuPont, Dow, Alfa Laval, Veolia, and Toray Disrupt Water Treatment",
+    "ko_title": "Ultrafiltration - Global Strategic Business Report 2026: Capitalize on a $3.9 Billion Market by 2032 as DuPont, Dow, Alfa Laval, Veolia, and Toray Disrupt Water Treatment",
+    "brief": "Boost ROI by targeting polymeric membranes, high-purity industries and sustainable water treatment, while leveraging energy-efficient designs and anti-fouling innovations. Dublin, ",
+    "summary": "Boost ROI by targeting polymeric membranes, high-purity industries and sustainable water treatment, while leveraging energy-efficient designs and anti-fouling innovations. Dublin, Dec. 03, 2026 (GLOBE ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "분리막/MBR",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "membrane",
+      "ultrafiltration",
+      "water treatment",
+      "veolia",
+      "toray",
+      "dupont",
+      "polymeric membrane"
+    ],
+    "policy_alert": "",
+    "date_context": "Dec. 03, 2026",
+    "specs": [
+      "3.9 Billion"
+    ],
+    "source": "Bing News Global UF MF",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f11a3d24a49388a0ddbe8e8856e16&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews-release%2f2026%2f12%2f03%2f3414954%2f28124%2fen%2fultrafiltration-global-strategic-business-report-2026-capitalize-on-a-3-9-billion-market-by-2032-as-dupont-dow-alfa-laval-veolia-and-toray-disrupt-water-treatment&c=12294581431868051222&mkt=en-us",
+    "score": 53,
+    "keywords": [
+      "membrane",
+      "ultrafiltration",
+      "water treatment",
+      "veolia",
+      "toray",
+      "dupont",
+      "polymeric membrane"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "search_rss",
+    "image": ""
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Membrane Water and Wastewater Treatment Industry Forecast 2026-2035 | PFAS Rules, Water Reuse, and Desalination Investment Drive 7% CAGR Through 2035",
+    "ko_title": "Membrane Water and Wastewater Treatment Industry Forecast 2026-2035 | PFAS Rules, Water Reuse, and Desalination Investment Drive 7% CAGR Through 2035",
+    "brief": "(GLOBE NEWSWIRE)-- \"Membrane Water and Wastewater Treatment Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com",
+    "summary": "(GLOBE NEWSWIRE)-- \"Membrane Water and Wastewater Treatment Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's offering. The ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "PFAS/오염물",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "membrane",
+      "wastewater",
+      "water reuse",
+      "water treatment",
+      "pfas",
+      "investment"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-12-15",
+    "specs": [
+      "7%"
+    ],
+    "source": "Bing News Global MBR",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f1195c27947c1ac32ac030a490d66&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews-release%2f2026%2f12%2f15%2f3421903%2f28124%2fen%2fmembrane-water-and-wastewater-treatment-industry-forecast-2026-2035-pfas-rules-water-reuse-and-desalination-investment-drive-7-cagr-through-2035-sax9zo&c=4740013553886707019&mkt=en-us",
+    "score": 46,
+    "keywords": [
+      "membrane",
+      "wastewater",
+      "water reuse",
+      "water treatment",
+      "pfas",
+      "investment"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-12-26",
+    "title": "청주 내수 하수처리장 개량공사 막바지…내년 5월 준공 - 뉴시스",
+    "ko_title": "청주 내수 하수처리장 개량공사 막바지…내년 5월 준공 - 뉴시스",
+    "brief": "청주 내수 하수처리장 개량공사 막바지…내년 5월 준공 뉴시스",
+    "summary": "청주 내수 하수처리장 개량공사 막바지…내년 5월 준공 뉴시스",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "수처리 산업동향",
+    "countries": [
+      "대한민국"
+    ],
+    "companies": [],
+    "technologies": [
+      "하수처리",
+      "수처리",
+      "하수처리장"
+    ],
+    "policy_alert": "",
+    "date_context": "기사 기준일: 2026-12-26",
+    "specs": [],
+    "source": "Google News Korea 재이용수 PFAS",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KVDktMGNGZzlpeE5Mck9hOUh3YmhXeEE5bWFiM0VoT3BRZ1RNeXAxMDg0ZjdMZ3U0RmE5SVJ4alczYk9TWWdpeHBKS1hyN3QzMkJBZEYtUm1PaGpJUGwwQg?oc=5",
+    "score": 26,
+    "keywords": [
+      "하수처리",
+      "수처리",
+      "하수처리장"
+    ],
+    "domestic": true,
+    "region": "domestic",
+    "source_type": "rss",
+    "image": ""
+  },
+  {
+    "date": "2026-10-29",
+    "title": "Water and Wastewater Treatment Technologies Market - Global Forecast to 2036 | Market to Reach US$191.12 Billion as PFAS Rules, Membrane Filtration, and Digital Water Drive 5.8 ...",
+    "ko_title": "Water and Wastewater Treatment Technologies Market - Global Forecast to 2036 | Market to Reach US$191.12 Billion as PFAS Rules, Membrane Filtration, and Digital Water Drive 5.8 ...",
+    "brief": "Dublin, Oct. 29, 2026 (GLOBE NEWSWIRE)-- \"Water and Wastewater Treatment Technologies Market, - Global Forecast to 2036\" has been added to ResearchAndMarkets.com's offering. The gl",
+    "summary": "Dublin, Oct. 29, 2026 (GLOBE NEWSWIRE)-- \"Water and Wastewater Treatment Technologies Market, - Global Forecast to 2036\" has been added to ResearchAndMarkets.com's offering. The global water and ...",
+    "why_important": "수처리 산업 관련 키워드가 포함되어 있어 모니터링 대상으로 분류되었습니다.",
+    "category": "PFAS/오염물",
+    "countries": [],
+    "companies": [],
+    "technologies": [
+      "membrane",
+      "wastewater",
+      "water treatment",
+      "pfas"
+    ],
+    "policy_alert": "",
+    "date_context": "Oct. 29, 2026",
+    "specs": [
+      "191.12 Billion"
+    ],
+    "source": "Bing News Global MBR",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f1195c27947c1ac32ac030a490d66&url=https%3a%2f%2ffinance.yahoo.com%2ftechnology%2farticles%2fwater-wastewater-treatment-technologies-market-161100681.html&c=13833927766061043742&mkt=en-us",
+    "score": 33,
+    "keywords": [
+      "membrane",
+      "wastewater",
+      "water treatment",
+      "pfas"
+    ],
+    "domestic": false,
+    "region": "global",
+    "source_type": "rss",
     "image": ""
   }
 ]
